@@ -3,7 +3,7 @@ Monitors changes in any folder or share
 
 A new program (2026) for W11 here: https://github.com/ednieuw/FilemonitorWindows
 
-A new program (2026) for MacOs here: 
+A new program (2026) for MacOs here: https://github.com/ednieuw/FileMonitorMacOS
 
 Download the "Publish" folder and start setup.
 The program will install and can be start from the program menu.

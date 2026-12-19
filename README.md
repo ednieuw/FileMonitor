@@ -1,6 +1,10 @@
 # FileMonitor
 Monitors changes in any folder or share
 
+A new program (2026) for W11 here: https://github.com/ednieuw/FilemonitorWindows
+
+A new program (2026) for MacOs here: 
+
 Download the "Publish" folder and start setup.
 The program will install and can be start from the program menu.
 Click on "Monitored path" (left top) to change to a folder or share.
